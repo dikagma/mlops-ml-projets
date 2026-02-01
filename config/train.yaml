@@ -14,7 +14,7 @@ split:
 
 model:
   name: "logistic_regression"
-  max_iter: 2000
+  max_iter: 3000
   class_weight: null     # ex: "balanced"
 
 artifacts_dir: "artifacts"

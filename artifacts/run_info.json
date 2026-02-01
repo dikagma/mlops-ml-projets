@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-02-01T12:37:22.876839+00:00",
+  "config": {
+    "data": {
+      "source": "iris",
+      "csv_path": "data/dataset.csv",
+      "target": "Exited"
+    },
+    "split": {
+      "test_size": 0.2,
+      "random_state": 42,
+      "stratify": true
+    },
+    "model": {
+      "name": "logistic_regression",
+      "max_iter": 2000,
+      "class_weight": null
+    },
+    "artifacts_dir": "artifacts"
+  },
+  "data_meta": {
+    "source": "iris",
+    "n_samples": 150,
+    "n_features": 4
+  },
+  "versions": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "numpy": "2.4.2",
+    "pandas": "3.0.0",
+    "scikit-learn": "1.8.0"
+  }
+}
